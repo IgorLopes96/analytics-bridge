@@ -29,7 +29,7 @@ I came to graduate study from a non-analytics background and spent six months te
 |---|---|
 | Elevator pitch and business case | [intro-to-pm/project-pitch.pdf](project-pitch.pdf) |
 | Project charter | [intro-to-pm/project-charter.pdf](project-charter.pdf) |
-| WBS and Budget | [WBS](intro_to_pm_2026-12-11_07.22am.png) | Excel](budget-and-wbs.xlsx) |
+| WBS and Budget | [WBS](intro_to_pm_2026-12-11_07.22am.png) | [Excel](budget-and-wbs.xlsx) |
 | Risk register (13 risks, scored by probability and impact) | [intro-to-pm/risk-register.pdf](risk-register.pdf) |
 | Jira dashboard (26 work items: 8 epics, 21 tasks) | [intro-to-pm/jira-dashboard.pdf](dashboard.pdf) |
 | Final presentation | [intro-to-pm/final-presentation.pdf](Analytics_Bridge_Presentation.pdf) |
