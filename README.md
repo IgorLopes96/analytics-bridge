@@ -32,7 +32,7 @@ I came to graduate study from a non-analytics background and spent six months te
 | Work breakdown structure and budget | [PDF](intro-to-pm/budget-and-wbs.pdf) · [Excel](budget-and-wbs.xlsx) |
 | Risk register (13 risks, scored by probability and impact) | [intro-to-pm/risk-register.pdf](risk-register.pdf) |
 | Jira dashboard (26 work items: 2 epics, 24 tasks) | [intro-to-pm/jira-dashboard.pdf](dashboard.pdf) |
-| Final presentation | [intro-to-pm/final-presentation.pdf](intro-to-pm/final-presentation.pdf) |
+| Final presentation | [intro-to-pm/final-presentation.pdf](Analytics_Bridge_Presentation.pdf) |
 
 ## How I managed it
 
