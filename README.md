@@ -75,7 +75,7 @@ Short promotional clips for the site are in [media/](media/).
 
 ## Related
 
-The [tech-communication](README.md) folder holds a group presentation from my Technical Communication course on how AI is changing analytics and project management.
+The [tech-communication]([README.md](https://github.com/IgorLopes96/Technical-Communication-How-AI-Is-Transforming-Business-Analytics-and-Project-Management)) folder holds a group presentation from my Technical Communication course on how AI is changing analytics and project management.
 
 ---
 **Igor M. Lopes**, CAPM® · MS Business Analytics and Project Management, University of Connecticut · [LinkedIn](https://linkedin.com/in/usbr-igorlopes) · [Kaggle](https://www.kaggle.com/igormlopes)
