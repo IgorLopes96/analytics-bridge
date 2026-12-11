@@ -72,7 +72,7 @@ The email sign-up for founding members and the idea of a future premium tier wer
 
 ## Related
 
-The [tech-communication](https://github.com/IgorLopes96/Technical-Communication-How-AI-Is-Transforming-Business-Analytics-and-Project-Management) folder holds a group presentation from my Technical Communication course on how AI is changing analytics and project management.
+The [tech-communication](https://github.com/IgorLopes96/Technical-Communication-How-AI-Is-Transforming-Business-Analytics-and-Project-Management) folder holds a group presentation from my Technical Communications in Business Analytics and Project Managememt course on how AI is changing analytics and project management.
 
 ---
 **Igor M. Lopes**, CAPM® · MS Business Analytics and Project Management, University of Connecticut · [LinkedIn](https://linkedin.com/in/usbr-igorlopes) · [Kaggle](https://www.kaggle.com/igormlopes)
