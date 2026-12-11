@@ -28,7 +28,7 @@ I came to graduate study from a non-analytics background and spent six months te
 | Deliverable | File |
 |---|---|
 | Elevator pitch and business case | [intro-to-pm/project-pitch.pdf](project-pitch.pdf) |
-| Project charter | [intro-to-pm/project-charter.pdf](intro-to-pm/project-charter.pdf) |
+| Project charter | [intro-to-pm/project-charter.pdf](project-charter.pdf) |
 | Work breakdown structure and budget | [PDF](intro-to-pm/budget-and-wbs.pdf) · [Excel](intro-to-pm/budget-and-wbs.xlsx) |
 | Risk register (13 risks, scored by probability and impact) | [intro-to-pm/risk-register.pdf](intro-to-pm/risk-register.pdf) |
 | Jira dashboard (26 work items: 2 epics, 24 tasks) | [intro-to-pm/jira-dashboard.pdf](intro-to-pm/jira-dashboard.pdf) |
